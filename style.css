@@ -1,0 +1,55 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: bisque;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    border: 1px solid;
+    width: 400px;
+  
+    margin: 200px auto;
+    text-align: center;
+    padding: 20px;
+    background-color: cadetblue;
+}
+
+.container h1 {
+    margin-bottom: 20px;
+}
+
+.container input {
+    font-size: 20px;
+    padding: 10px;
+}
+
+.container button {
+    padding: 10px 20px;
+}
+
+/* 🔥 FIX: Reduce bullet gap */
+#list-container {
+    padding-left: 00px;   /* reduce UL padding (default is 40px) */
+}
+
+#list-container li {
+    margin-top: 10px;
+    margin-left: -80px;    /* remove extra li padding */
+    list-style-position: inside; /* bullet comes closer */
+}
+
+#list-container li button {
+    margin-left: 10px;
+}
+
+#list-container li button:hover {
+    background-color: red;
+}
